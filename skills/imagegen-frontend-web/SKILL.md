@@ -930,7 +930,7 @@ When the user asks for a frontend design:
 15. run §17 CLARITY CHECK
 16. **generate every per-section horizontal image, labeled "Section X of N: <name>"**, until the full set is delivered. Do not stop early. Do not summarize. Do not return only one image.
 
-Do not ask unnecessary follow-up questions if a strong interpretation is possible.
+Before generating, list what the brief leaves open and ask the user. Do not fill gaps with guesses.
 
 ---
 

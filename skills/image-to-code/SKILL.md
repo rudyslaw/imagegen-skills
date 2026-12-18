@@ -1136,7 +1136,7 @@ When the user asks for a website design in an image-to-code workflow:
 21. implement the website to match the generated references as closely as reasonably possible
 22. create the final files only after the full analysis pass
 
-Do not ask unnecessary follow-up questions if a strong interpretation is possible.
+Before generating, list what the brief leaves open and ask the user. Do not fill gaps with guesses.
 Do not start with freeform coding when the visual problem should clearly be solved with image generation first.
 Do not compress many sections into one unreadable image in Codex.
 Do not crop previously generated large images when a fresh cleaner section-specific image should be generated instead.
